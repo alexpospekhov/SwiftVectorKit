@@ -1,0 +1,31 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "SwiftVectorKit",
+  "description": "On-device semantic code search, AST vector indexing, and MCP tooling for Swift on Apple Silicon using Accelerate (vDSP) and Apple Neural Engine.",
+  "codeRepository": "https://github.com/alexpospekhov/SwiftVectorKit",
+  "url": "https://github.com/alexpospekhov/SwiftVectorKit",
+  "version": "0.1.1",
+  "datePublished": "2026-12-06",
+  "license": "https://spdx.org/licenses/Apache-2.0",
+  "programmingLanguage": [
+    "Swift"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-0382-4576",
+      "givenName": "Alex",
+      "familyName": "Pospekhov",
+      "url": "https://alexpospekhov.com"
+    }
+  ],
+  "keywords": [
+    "swift",
+    "apple-silicon",
+    "vector-search",
+    "semantic-search",
+    "mcp",
+    "apple-neural-engine"
+  ]
+}
