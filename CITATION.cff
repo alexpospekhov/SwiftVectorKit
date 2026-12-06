@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "SwiftVectorKit: On-Device Semantic Code Search and AST Vector Indexing for Swift on Apple Silicon"
+message: "If you use SwiftVectorKit in your research or tooling, please cite this software release."
+type: software
+authors:
+  - given-names: Alex
+    family-names: Pospekhov
+    orcid: "https://orcid.org/0009-0006-0382-4576"
+repository-code: "https://github.com/alexpospekhov/SwiftVectorKit"
+license: Apache-2.0
+version: "0.1.1"
+date-released: "2026-12-06"
+keywords:
+  - swift
+  - apple-silicon
+  - vector-search
+  - semantic-search
+  - mcp
+  - accelerate
+  - apple-neural-engine
